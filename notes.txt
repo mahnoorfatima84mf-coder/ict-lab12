@@ -1,2 +1,3 @@
 Git is a distributed version control system that tracks changes to
 files.
+Login form: users can enter a name and password.
